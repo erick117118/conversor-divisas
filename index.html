@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Divisas</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<body>
+
+    <main class="container">
+
+        <div class="card">
+
+            <div class="header">
+                <h1>Conversor de Divisas</h1>
+
+                <p>
+                    Consulta tasas de cambio en tiempo real y convierte monedas fácilmente.
+                </p>
+            </div>
+
+            <form id="converterForm">
+
+                <div class="form-group">
+                    <label for="amount">Cantidad</label>
+
+                    <input
+                        type="number"
+                        id="amount"
+                        placeholder="Ingresa una cantidad"
+                    >
+                </div>
+
+                <div class="currency-row">
+
+                    <div class="form-group">
+                        <label for="fromCurrency">De</label>
+
+                        <select id="fromCurrency">
+
+                            <option value="">Selecciona</option>
+                            <option value="USD">USD - Dólar Estadounidense</option>
+                            <option value="MXN">MXN - Peso Mexicano</option>
+                            <option value="EUR">EUR - Euro</option>
+                            <option value="GBP">GBP - Libra Esterlina</option>
+                            <option value="JPY">JPY - Yen Japonés</option>
+                            <option value="CAD">CAD - Dólar Canadiense</option>
+                            <option value="AUD">AUD - Dólar Australiano</option>
+                            <option value="CHF">CHF - Franco Suizo</option>
+                            <option value="CNY">CNY - Yuan Chino</option>
+                            <option value="BRL">BRL - Real Brasileño</option>
+                            <option value="ARS">ARS - Peso Argentino</option>
+
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="toCurrency">A</label>
+
+                        <select id="toCurrency">
+
+                            <option value="">Selecciona</option>
+                            <option value="USD">USD - Dólar Estadounidense</option>
+                            <option value="MXN">MXN - Peso Mexicano</option>
+                            <option value="EUR">EUR - Euro</option>
+                            <option value="GBP">GBP - Libra Esterlina</option>
+                            <option value="JPY">JPY - Yen Japonés</option>
+                            <option value="CAD">CAD - Dólar Canadiense</option>
+                            <option value="AUD">AUD - Dólar Australiano</option>
+                            <option value="CHF">CHF - Franco Suizo</option>
+                            <option value="CNY">CNY - Yuan Chino</option>
+                            <option value="BRL">BRL - Real Brasileño</option>
+                            <option value="ARS">ARS - Peso Argentino</option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="swap-container">
+                    <button type="button" id="swapBtn">
+                        Intercambiar monedas
+                    </button>
+                </div>
+
+                <button type="submit" id="convertBtn">
+                    Convertir
+                </button>
+
+            </form>
+
+            <div id="result" class="result-box">
+    Selecciona las monedas y realiza una conversión.
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</body>
+</html>
